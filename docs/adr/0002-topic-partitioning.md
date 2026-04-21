@@ -89,5 +89,5 @@ Moot in v1 — Conductrix is explicitly single-tenant and single-region (see ADR
 ## Open questions
 
 - **Signal vs. state-transition topics.** Should workflow signals and state transitions share `conductrix.<type>.events` (distinguished by a `conductrix.event-type` header) or live on separate topics (`conductrix.<type>.signals`)? Tentative direction: single topic, header-discriminated. Decided in a later ADR on the signal model.
-- **Retention of completed workflows.** Time-based retention drops completed workflows' tail events after a window; offset-based replay beyond the window is not supported. The precise relationship between workflow lifecycle and Kafka retention is addressed in a future ADR on offset semantics.
+- **Retention of completed workflows.** Time-based retention drops completed workflows' tail events after a window; offset-based replay beyond the window is not supported. The precise relationship between workflow lifecycle and Kafka retention is addressed in [ADR-0003](0003-offset-semantics-and-retention.md).
 - **Partition-count evolution.** A migration path for increasing `partitions` on an existing workflow type — without breaking ordering for in-flight instances — is deliberately deferred. The likely shape is: register a new type version, shadow-write, drain, cut over.

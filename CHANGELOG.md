@@ -17,3 +17,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Apache License 2.0.
 - Basic CI (`mvn -B verify` on push and pull request to `main`).
 - `ADR-0002: Topic partitioning model` — one topic per workflow type, partitioned by workflow ID, Kafka-default-partitioner-compatible hashing.
+- `ADR-0003: Offset semantics and retention` — standard Kafka offsets with no coupling to workflow state; workflow-lifecycle-aware retention (active workflows retained, completed + grace period default 7 days); Kafka surface framed as a projection over the EventLog.
