@@ -65,6 +65,6 @@ Coordinated-omission-corrected latency measurement (HdrHistogram-style), sustain
 
 ## Subsequent ADRs
 
-- **ADR-0002** — Topic partitioning model (per workflow ID vs. per workflow type).
+- [ADR-0002](docs/adr/0002-topic-partitioning.md) — Topic partitioning model (per workflow ID vs. per workflow type). **Accepted.**
 - **ADR-0003** — Offset semantics (relationship between Kafka consumer offset and workflow state cursor).
 - **ADR-0004** — Determinism contract for the Java SDK (what is and is not replay-safe).

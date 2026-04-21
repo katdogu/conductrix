@@ -16,3 +16,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Multi-module Maven layout: `conductrix-core`, `conductrix-kafka`, `conductrix-sdk-java`, `benchmarks`.
 - Apache License 2.0.
 - Basic CI (`mvn -B verify` on push and pull request to `main`).
+- `ADR-0002: Topic partitioning model` — one topic per workflow type, partitioned by workflow ID, Kafka-default-partitioner-compatible hashing.
