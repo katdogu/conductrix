@@ -11,7 +11,7 @@
 
     <name>Conductrix (parent)</name>
     <description>Durable workflow engine with Kafka wire-protocol consumer-side compatibility.</description>
-    <url>https://github.com/dogukan/conductrix</url>
+    <url>https://github.com/katdogu/conductrix</url>
 
     <licenses>
         <license>
@@ -35,11 +35,25 @@
 
         <maven-compiler-plugin.version>3.13.0</maven-compiler-plugin.version>
         <maven-surefire-plugin.version>3.5.2</maven-surefire-plugin.version>
+
+        <junit.version>5.11.4</junit.version>
+        <assertj.version>3.26.3</assertj.version>
     </properties>
 
     <dependencyManagement>
         <dependencies>
-            <!-- Dependency versions will be managed here as modules grow. -->
+            <dependency>
+                <groupId>org.junit</groupId>
+                <artifactId>junit-bom</artifactId>
+                <version>${junit.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.assertj</groupId>
+                <artifactId>assertj-core</artifactId>
+                <version>${assertj.version}</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
