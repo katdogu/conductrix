@@ -18,7 +18,7 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
  * Behavioural contract every {@link EventLog} implementation must satisfy.
  * Subclass and override {@link #newLog()}.
  */
-abstract class EventLogContract {
+public abstract class EventLogContract {
 
     protected abstract EventLog newLog();
 
