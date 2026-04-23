@@ -67,4 +67,4 @@ Coordinated-omission-corrected latency measurement (HdrHistogram-style), sustain
 
 - [ADR-0002](docs/adr/0002-topic-partitioning.md) — Topic partitioning model (per workflow ID vs. per workflow type). **Accepted.**
 - [ADR-0003](docs/adr/0003-offset-semantics-and-retention.md) — Offset semantics and retention (standard Kafka offsets; workflow-lifecycle-aware retention). **Accepted.**
-- **ADR-0004** — Determinism contract for the Java SDK (what is and is not replay-safe).
+- [ADR-0004](docs/adr/0004-determinism-contract.md) — Determinism contract for the Java SDK (replay-safe primitives, forbidden operations, replay-diff enforcement). **Accepted.**
